@@ -1,2 +1,2 @@
-# Organic-molecules
+# organic-chemistry
 
