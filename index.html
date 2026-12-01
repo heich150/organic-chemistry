@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cambridge 9701 Organic Molecules (1 Dec 17:20)</title>
+<title>Cambridge 9701 Organic Molecules (1 Dec 23:00)</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f5f4;color:#17231f;line-height:1.5}
@@ -73,7 +73,7 @@ body.shapes .plain{cursor:pointer;text-decoration:underline dotted}
 .qbox{max-width:640px;margin:auto}.qrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 .qdraw{background:#fff;border:1px solid #d5ddd9;border-radius:8px;min-height:240px;display:flex;align-items:center;justify-content:center;padding:12px;margin:10px 0}
 .qdraw>div{width:100%;display:flex;justify-content:center}.qdraw svg{max-width:100%;height:auto;zoom:1.2}.qdraw canvas{height:300px}.qdraw .plain{font-size:2rem}
-.qdraw .sk,.qdraw .full,.qdraw .balls{display:none!important}
+#quiz .qdraw .sk,#quiz .qdraw .full,#quiz .qdraw .balls{display:none!important}
 #quiz[data-v=sk] .qdraw .sk,#quiz[data-v=fu] .qdraw .full,#quiz[data-v=ba] .qdraw .balls{display:flex!important}
 #quiz svg .fgl{display:none}#quiz.groups.ans svg .fgl{display:inline}
 #quiz .hit{pointer-events:none;fill:transparent;stroke:none}
@@ -118,7 +118,7 @@ main{padding-bottom:60px}
 body.hidenames .card:not(.shown) .mbtn,body.hidemols .card:not(.shown) .mbtn{display:none}
 @media print{#mech,.mbtn{display:none}}
 </style></head><body>
-<div class="wrap"><h1>Organic molecules: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 1 Dec 2026, 17:20</small></p>
+<div class="wrap"><h1>Organic molecules: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 1 Dec 2026, 23:00</small></p>
 <p>303 structures: compound classes with 1 to 10 carbon atoms, two syllabus examples above 10 carbons (shown at the slider’s “10+” setting) and some interesting molecules. The “Max C atoms” slider sets the limit for the compound classes (the default is 6). Apart from the alkanes up to C6 and the alkenes up to C4, expect a selection rather than every isomer.</p><p>Choose skeletal, all-atom (displayed formula) or 3D ball-and-stick view. Drag a 3D model to rotate it (on a touchscreen, drag sideways first), or use the arrow keys. To practise, hide the names or the molecules, then click or tap a card to check your answer, or start a random quiz. Type or click a molecular formula to find the molecules on this page that share it. Turn on “Shapes &amp; bonding”, then click or tap a carbon atom. The all-atom view shows every atom and bond, but many of its angles are not the real bond angles. For example, alkane chains are drawn with 90° angles, although the real angles are about 109.5°.</p></div>
 <div class="bar"><div class="wrap">
 <div class="tg" role="group" aria-labelledby="t-find"><span class="tgt" id="t-find">Find</span><div class="tgc"><span class="qwrap"><input id="q" type="search" placeholder="Name, class or formula, e.g. C4H8O2" aria-label="Search"><button id="qclear" type="button" aria-label="Clear search" title="Clear search" hidden>✕</button></span><select id="lv" aria-label="Level"><option value="">All levels</option><option value="as">AS only</option><option value="a">A Level (A2) additions</option></select><label class="maxc" for="mc">Max C atoms: <output id="mcv" for="mc">6</output><input id="mc" type="range" min="1" max="10" step="1" value="6" autocomplete="off"></label></div></div>
