@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cambridge 9701 Organic Molecules (1 Dec 23:00)</title>
+<title>Organic chemistry: Cambridge 9701 AS &amp; A Level</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f5f4;color:#17231f;line-height:1.5}
@@ -102,7 +102,7 @@ main{padding-bottom:60px}
 #mfig svg{display:block;width:100%;height:auto;max-height:56vh;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;user-select:none;-webkit-user-select:none}
 #mfig.draw-mode{cursor:pointer}
 #mfig .tx{font-size:24px;text-anchor:middle;dominant-baseline:central;fill:#111}#mfig .sm{font-size:19px}
-#mfig .tx.me{text-anchor:end}#mfig .br{fill:#8c3b22}#mfig .new{fill:#14614a;font-weight:700}
+#mfig .tx.me{text-anchor:end}#mfig .br{fill:#8c3b22}
 #mfig .bd{stroke:#111;stroke-width:2.2;stroke-linecap:round}
 #mfig .arrow{fill:none;stroke:#c2410c;stroke-width:3;stroke-linecap:round}#mfig .head{fill:#c2410c}
 #mfig .q{font-size:56px;fill:#9fada7}#mfig .pop{animation:mfade .5s both}
@@ -113,12 +113,13 @@ main{padding-bottom:60px}
 #mfig .t.sel{fill:#f08c0033;stroke:#c2410c;stroke-width:2.5}
 #mpick{max-width:100%;min-width:0}#mchoices:empty{display:none}#mchoices button{font-size:1.05rem}#mchoices button.right{background:#14614a;color:#fff;opacity:1}#mchoices button.wrong{border-color:#c2410c;text-decoration:line-through}
 #mfig .dot{fill:#c2410c}#mfig .cl{fill:#1c7a29}#mfig .flow{stroke:#111;stroke-width:2.2}
+#mnote{font-size:.92rem;margin:6px 0;padding:8px 10px;background:#fff7e6;border-left:4px solid #c2410c;border-radius:4px}#mnote summary{cursor:pointer}#mnote p{margin:8px 0 0}#mnote[hidden]{display:none}
 #mtitle{font-size:1.1rem;margin:8px 0 2px}#mtext{min-height:5.5em;margin:8px 0}#mfeed{font-weight:600;min-height:1.5em;margin:4px 0}
 .mbtn{margin-top:6px;font-size:.82rem;padding:3px 10px;border-color:#14614a;color:#14614a;align-self:flex-start}
 body.hidenames .card:not(.shown) .mbtn,body.hidemols .card:not(.shown) .mbtn{display:none}
 @media print{#mech,.mbtn{display:none}}
 </style></head><body>
-<div class="wrap"><h1>Organic molecules: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 1 Dec 2026, 23:00</small></p>
+<div class="wrap"><h1>Organic chemistry: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 1 Dec 2026, 23:34</small></p>
 <p>303 structures: compound classes with 1 to 10 carbon atoms, two syllabus examples above 10 carbons (shown at the slider’s “10+” setting) and some interesting molecules. The “Max C atoms” slider sets the limit for the compound classes (the default is 6). Apart from the alkanes up to C6 and the alkenes up to C4, expect a selection rather than every isomer.</p><p>Choose skeletal, all-atom (displayed formula) or 3D ball-and-stick view. Drag a 3D model to rotate it (on a touchscreen, drag sideways first), or use the arrow keys. To practise, hide the names or the molecules, then click or tap a card to check your answer, or start a random quiz. Type or click a molecular formula to find the molecules on this page that share it. Turn on “Shapes &amp; bonding”, then click or tap a carbon atom. The all-atom view shows every atom and bond, but many of its angles are not the real bond angles. For example, alkane chains are drawn with 90° angles, although the real angles are about 109.5°.</p></div>
 <div class="bar"><div class="wrap">
 <div class="tg" role="group" aria-labelledby="t-find"><span class="tgt" id="t-find">Find</span><div class="tgc"><span class="qwrap"><input id="q" type="search" placeholder="Name, class or formula, e.g. C4H8O2" aria-label="Search"><button id="qclear" type="button" aria-label="Clear search" title="Clear search" hidden>✕</button></span><select id="lv" aria-label="Level"><option value="">All levels</option><option value="as">AS only</option><option value="a">A Level (A2) additions</option></select><label class="maxc" for="mc">Max C atoms: <output id="mcv" for="mc">6</output><input id="mc" type="range" min="1" max="10" step="1" value="6" autocomplete="off"></label></div></div>
@@ -145,7 +146,8 @@ body.hidenames .card:not(.shown) .mbtn,body.hidemols .card:not(.shown) .mbtn{dis
 </div></div>
 <div id="mech" hidden role="dialog" aria-modal="true" aria-label="Reaction mechanisms"><div class="qbox">
 <div class="qrow mrow"><b style="flex:1">Mechanisms <small>(prototype)</small></b><button id="mx" type="button">Close</button></div>
-<div class="qrow mrow"><label for="mpick">AS mechanism:</label><select id="mpick"><option value="add">Electrophilic addition: propene + HBr</option><option value="rad">Free-radical substitution: ethane + Cl₂</option></select></div>
+<div class="qrow mrow"><label for="mpick">AS mechanism:</label><select id="mpick"><option value="add">Electrophilic addition: propene + HBr</option><option value="br">Electrophilic addition: ethene + Br₂</option><option value="rad">Free-radical substitution: ethane + Cl₂</option></select></div>
+<details id="mnote" hidden><summary><b>Exam version, not fully correct.</b> This open carbocation is the mechanism used in the Cambridge syllabus and exam mark schemes, so learn it for the exam.</summary><p>Evidence shows that Br₂ really reacts through a cyclic <b>bromonium ion</b>, in which one Br bridges both carbons. The two Br atoms add to opposite faces of the double bond (anti addition), which an open carbocation would not explain.</p></details>
 <div class="qrow mrow" id="mroutes"><span class="seg" role="group" aria-label="Route"><button type="button" data-r="maj">Via 2° carbocation (major)</button><button type="button" data-r="min">Via 1° carbocation (minor)</button></span></div>
 <div class="qrow mrow"><span class="seg" role="group" aria-label="Mode"><button type="button" data-mm="draw" id="mdrawb">Draw the arrows</button><button type="button" data-mm="watch">Watch</button></span></div>
 <h2 id="mtitle"></h2>
@@ -331,8 +333,8 @@ function ions(major){
 const px=major?208:272,out={atoms:[C2,C1],bonds:[['cc','c2','c1',1,'C–C bond']],notes:[],lone:[]};
 const add=(c,id,x,y,t,say,cls)=>{out.atoms.push(A(id,x,y,t,say,cls));out.bonds.push(['b'+id,c,id,1,'bond from carbon to '+say])};
 if(major){add('c2','me',163,270,CH3,'the methyl group');add('c2','h2',163,180,'H','a hydrogen on the middle carbon');
-add('c1','new',272,161,'H','the new hydrogen','new');add('c1','h1a',336,225,'H','a hydrogen on the end carbon');add('c1','h1b',272,289,'H','a lower hydrogen on the end carbon')}
-else{add('c2','me',144,225,CH3,'the methyl group');add('c2','new',208,161,'H','the new hydrogen','new');add('c2','h2',208,289,'H','a hydrogen on the middle carbon');
+add('c1','new',272,161,'H','the new hydrogen');add('c1','h1a',336,225,'H','a hydrogen on the end carbon');add('c1','h1b',272,289,'H','a lower hydrogen on the end carbon')}
+else{add('c2','me',144,225,CH3,'the methyl group');add('c2','new',208,161,'H','the new hydrogen');add('c2','h2',208,289,'H','a hydrogen on the middle carbon');
 add('c1','h1a',317,180,'H','a hydrogen on the end carbon');add('c1','h1b',317,270,'H','a lower hydrogen on the end carbon')}
 out.atoms.push(A('br',px,94,'Br','bromide ion','br'));
 out.notes=[[major?231:249,204,'+',1],[px+34,62,'−',1]];
@@ -348,14 +350,37 @@ const c=major?'c2':'c1',x=major?208:272;
 const at90=major?{me:[144,225],h2:[208,289]}:{h1a:[336,225],h1b:[272,289]};
 o.atoms=o.atoms.map(a=>a.id==='br'?A('br',x,161,'Br','bromine','br'):at90[a.id]?{...a,x:at90[a.id][0],y:at90[a.id][1]}:a);
 o.bonds.push(['cbr',c,'br',1,'C–Br bond']);return o}
+// ethene + Br2: the same layouts as propene + HBr with H replaced by Br (the new Br is shown in green)
+function stepE(){const o=step1(),by=a=>o.atoms.findIndex(x=>x.id===a);
+o.atoms[by('me')]=A('me',163,270,'H','lower hydrogen on the left carbon');
+o.atoms[by('h')]=A('h',240,136,'Br','nearer bromine of Br₂','br');o.atoms[by('br')]=A('br',240,72,'Br','further bromine of Br₂','br');
+o.bonds=o.bonds.map(b=>b[0]==='b1'?['b1','c2','me',1,'lower C–H bond on the left carbon']:b[0]==='hbr'?['bb','h','br',1,'Br–Br bond']:b);
+o.arrows[1].from=['bb'];
+o.notes=[[299,133,'δ+',0,'h'],[198,45,'δ−',0,'br']];
+o.lone=[['lpt',240,48,0],['lpl',215,72,1],['lpr',265,72,1],['nlpl',210,136,1],['nlpr',270,136,1],['nlpb',240,158,0]];
+o.arrows[0].d=()=>[[226,216],[170,176],[221,148]];
+o.dipHint='Br₂ is non-polar until it meets the C=C bond. Which Br is closer to the π electrons? They repel the bonding pair, so the nearer Br becomes δ+ and the further Br δ−.';
+o.dipLook='Look at the Br–Br molecule: which of its atoms should carry this partial charge?';return o}
+function ionsE(){const o=ions(false);
+o.atoms=o.atoms.map(a=>a.id==='me'?A('me',144,225,'H','hydrogen on the left carbon'):a.id==='new'?A('new',208,161,'Br','the bromine added in step 1','br'):a.id==='h2'?A('h2',208,289,'H','hydrogen below the left carbon'):a);
+o.bonds=o.bonds.map(b=>b[0]==='bnew'?['bnew','c2','new',1,'C–Br bond on the left carbon']:b[0]==='bme'?['bme','c2','me',1,'bond to the left hydrogen']:b[0]==='bh2'?['bh2','c2','h2',1,'bond to the lower hydrogen']:b);return o}
+function productE(){const o=ionsE();o.lone=[];o.arrows=[];o.notes=[];
+const at90={h1a:[336,225],h1b:[272,289]};
+o.atoms=o.atoms.map(a=>a.id==='br'?A('br',272,161,'Br','bromine','br'):at90[a.id]?{...a,x:at90[a.id][0],y:at90[a.id][1]}:a);
+o.bonds.push(['cbr','c1','br',1,'C–Br bond on the right carbon']);return o}
 const ROUTE={
+eth:[
+{h:'Step 1: the C=C bond attacks Br–Br',f:stepE,t:'Br₂ is non-polar, but as it approaches the electron-rich C=C bond, the π electrons repel the electrons in the Br–Br bond. This induces a dipole: the nearer Br becomes δ+ and the further Br δ−. An electron pair from the π bond forms a new C–Br bond to the δ+ Br. At the same time the Br–Br bond breaks heterolytically, and both of its electrons go to the other Br. This forms a carbocation and a bromide ion.'},
+{h:'Step 2: Br⁻ attacks the carbocation',f:ionsE,t:'The intermediate is a carbocation. A lone pair on the bromide ion forms a new bond to the positive carbon.'},
+{h:'Product: 1,2-dibromoethane',f:productE,t:'1,2-dibromoethane, BrCH₂CH₂Br, forms: each carbon of the original double bond has gained one Br. In the exam this is the mechanism to draw, but remember that a bromonium ion is the better description.'}],
+
 maj:[
 {h:'Step 1: the C=C bond attacks H–Br',f:step1,t:'H–Br is polar because bromine is more electronegative than hydrogen. The electron-rich C=C bond acts on the δ+ hydrogen: an electron pair from the π bond forms a new C–H bond. At the same time the H–Br bond breaks heterolytically, and both of its electrons go to Br. Here the new H joins the end carbon.'},
-{h:'Step 2: Br⁻ attacks the carbocation',f:()=>ions(true),t:'The intermediate is a secondary carbocation: the positive carbon is bonded to two alkyl groups. A lone pair on the bromide ion forms a new bond to the positive carbon. The H added in step 1 is shown in green.'},
+{h:'Step 2: Br⁻ attacks the carbocation',f:()=>ions(true),t:'The intermediate is a secondary carbocation: the positive carbon is bonded to two alkyl groups. A lone pair on the bromide ion forms a new bond to the positive carbon.'},
 {h:'Product: 2-bromopropane (major)',f:()=>product(true),t:'2-bromopropane is the major product. A secondary carbocation is more stable than a primary one, because two alkyl groups release electron density towards the positive carbon (inductive effect), compared with only one. So the reaction goes mainly through this intermediate. This agrees with Markovnikov’s rule.'}],
 min:[
 {h:'Step 1: the C=C bond attacks H–Br',f:step1,t:'The two curly arrows are the same as in the major route. The difference is which carbon gets the new H: this time it is the middle carbon, leaving the positive charge on the end carbon.'},
-{h:'Step 2: Br⁻ attacks the carbocation',f:()=>ions(false),t:'The intermediate is a primary carbocation: the positive carbon is bonded to only one alkyl group, so it is less stable. A lone pair on the bromide ion forms a new bond to the positive carbon. The H added in step 1 is shown in green.'},
+{h:'Step 2: Br⁻ attacks the carbocation',f:()=>ions(false),t:'The intermediate is a primary carbocation: the positive carbon is bonded to only one alkyl group, so it is less stable. A lone pair on the bromide ion forms a new bond to the positive carbon.'},
 {h:'Product: 1-bromopropane (minor)',f:()=>product(false),t:'1-bromopropane is only the minor product, because the primary carbocation needed to make it is less stable than the secondary one.'}]};
 // free-radical substitution of ethane. All drawings use 90 degree angles.
 const G=46;
@@ -425,7 +450,9 @@ function trim(a,b,r){const d=Math.hypot(b.x-a.x,b.y-a.y);return[a.x+(b.x-a.x)*r/
 function arrowSVG(p){const[s,c,e]=p,d=Math.hypot(e[0]-c[0],e[1]-c[1]),u=[(e[0]-c[0])/d,(e[1]-c[1])/d];
 const b=[e[0]-u[0]*12,e[1]-u[1]*12],stop=[e[0]-u[0]*7,e[1]-u[1]*7];
 return`<path class="arrow" pathLength="1" d="M${s} Q${c} ${stop}"/><polygon class="head" points="${e} ${b[0]-u[1]*6.5},${b[1]+u[0]*6.5} ${b[0]+u[1]*6.5},${b[1]-u[0]*6.5}"/>`}
-function controls(){$('mroutes').hidden=kind!=='add';$('mdrawb').textContent=kind==='add'?'Draw the arrows':'Complete the equation';
+function setMech(v){if(v==='br'){kind='add';route='eth'}else{kind=v;route='maj'}}
+const picked=()=>kind==='add'&&route==='eth'?'br':kind;
+function controls(){$('mroutes').hidden=kind!=='add'||route==='eth';$('mnote').hidden=!(kind==='add'&&route==='eth');$('mdrawb').textContent=kind==='add'?'Draw the arrows':'Complete the equation';
 document.querySelectorAll('#mech [data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===route));
 document.querySelectorAll('#mech [data-mm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mm===mode))}
 function render(animate){
@@ -438,7 +465,7 @@ for(const a of view.atoms){const me=a.t===CH3;s+=text(me?a.x+9:a.x,a.y,a.t,me?'m
 for(const[x,y,t,ring]of view.notes)if(t==='+')targets.push({id:'plus',kind:'atom',say:'positive charge',seg:[[x,y],[x,y]]});
 const need=view.notes.filter(n=>n[4]),dipole=mode==='draw'&&need.some(n=>!dip.has(n[4]));
 for(const[x,y,t,ring,atom]of view.notes)if(!atom||mode!=='draw'||dip.has(atom))s+=(ring?`<circle cx="${x}" cy="${y}" r="9.5" fill="none" stroke="#111" stroke-width="1.5"/>`:'')+text(x,y,t,'sm');
-view.lone.forEach(([id,x,y,v])=>{for(const o of[-5,5])s+=`<circle cx="${x+(v?0:o)}" cy="${y+(v?o:0)}" r="2.9" fill="#111"/>`;targets.push({id,kind:'lone',say:'lone pair '+{lpb:'below',lpt:'above',lpl:'left of',lpr:'right of'}[id]+' bromine',seg:[[x,y],[x,y]]})});
+view.lone.forEach(([id,x,y,v])=>{for(const o of[-5,5])s+=`<circle cx="${x+(v?0:o)}" cy="${y+(v?o:0)}" r="2.9" fill="#111"/>`;targets.push({id,kind:'lone',say:(id[0]==='n'?'lone pair '+{nlpl:'left of',nlpr:'right of',nlpb:'below'}[id]+' the nearer bromine':'lone pair '+{lpb:'below',lpt:'above',lpl:'left of',lpr:'right of'}[id]+' bromine'),seg:[[x,y],[x,y]]})});
 if(dipole)targets=targets.filter(t=>t.kind==='atom');
 let arrows='';view.arrows.forEach((a,k)=>{if(mode==='watch')arrows+=arrowSVG(a.d(a.from[0]));else if(done.has(k))arrows+=arrowSVG(a.d(done.get(k)))});
 s+=`<g class="${animate?'anim':''}">${arrows}</g>`;
@@ -461,8 +488,8 @@ if(!chip)return say('First choose δ+ or δ− below the drawing.');
 const want=need.find(n=>n[2]===chip);
 if(t.id===want[4]){dip.add(t.id);const c=chip;chip=null;render(false);
 say(dip.size===need.length?'✓ Partial charges correct. Now draw both curly arrows: tap where the electron pair starts, then where it goes.':`✓ ${c} is correct. Now add the other partial charge.`)}
-else if(need.some(n=>n[4]===t.id))say('Think about electronegativity: which atom in H–Br attracts the bonding electrons more strongly?');
-else say('Look at the H–Br molecule: which of its atoms should carry this partial charge?')}
+else if(need.some(n=>n[4]===t.id))say(view.dipHint||'Think about electronegativity: which atom in H–Br attracts the bonding electrons more strongly?');
+else say(view.dipLook||'Look at the H–Br molecule: which of its atoms should carry this partial charge?')}
 function choose(t){
 if($('mfig').classList.contains('dipole'))return chooseDip(t);
 const say=m=>$('mfeed').textContent=m,starts=id=>view.arrows.findIndex((a,k)=>!done.has(k)&&a.from.includes(id));
@@ -471,12 +498,13 @@ if(t.kind==='atom')say(t.id==='br'&&view.arrows.some(a=>a.from.includes('lpb'))?
 else if(starts(t.id)<0)say(view.arrows.some((a,k)=>done.has(k)&&a.from.includes(t.id))?'You have already drawn that arrow. Now find the other one.':'That electron pair does not move in this step. Try another.');
 else{sel=t.id;say('Good start. Now tap where this electron pair goes.')}}
 else if(t.id===sel){sel=null;say('Selection cleared.')}
-else{const k=starts(sel),a=view.arrows[k],end=t.kind==='lone'?'br':t.id;
+else{const k=starts(sel),a=view.arrows[k],end=t.kind==='lone'?(t.id[0]==='n'?'h':'br'):t.id;
 if(end===a.to){done.set(k,sel);sel=null;const all=done.size===view.arrows.length;render(false);
 
 say(all?'✓ Correct. Press Next to see what forms.':'✓ Correct. One more arrow to draw.');if(all)$('mnext').focus({preventScroll:true});return}
 if(sel==='db'&&end==='br')say('Br is δ−, so it would repel this electron pair. Which atom is δ+?');
 else if(sel==='hbr'&&t.id==='h')say('Br is more electronegative than H. Which atom takes both electrons?');
+else if(sel==='bb'&&end==='h')say('The Br that has just bonded to carbon cannot take them. Both electrons of the Br–Br bond go to the other Br, which becomes bromide.');
 else if(starts(t.id)>=0){sel=t.id;say('Starting point changed. Now tap where this electron pair goes.')}
 else say('The starting point is right, but the electron pair does not go there. Try another end point.')}
 render(false)}
@@ -486,7 +514,7 @@ if(e.detail===0)return;
 const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()),p=[q.x,q.y];
 let best=null,bd=34;for(const t of targets){const d=segDist(p,t.seg);if(d<bd){bd=d;best=t}}if(best)choose(best)});
 $('mfig').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('t')){e.preventDefault();const k=+e.target.dataset.k;choose(targets[k]);const n=$('mfig').querySelector(`[data-k="${k}"]`);if(n)n.focus()}});
-$('mpick').onchange=()=>{kind=$('mpick').value;route='maj';go(0)};
+$('mpick').onchange=()=>{setMech($('mpick').value);go(0)};
 $('mback').onclick=()=>go(at-1);$('mnext').onclick=()=>go(at+1);
 $('mextra').onclick=()=>{const b=$('mextra').textContent;if(b==='Replay arrows')render(true);else if(b==='Start again')go(0);
 else if(kind==='rad'){solved=true;radDraw(true);$('mfeed').textContent='Answer shown. Press Next to go on.'}
@@ -495,12 +523,12 @@ else{view.arrows.forEach((a,k)=>{if(!done.has(k))done.set(k,a.from[0])});sel=nul
 document.querySelectorAll('#mech [data-r]').forEach(b=>b.onclick=()=>{route=b.dataset.r;go(0)});
 document.querySelectorAll('#mech [data-mm]').forEach(b=>b.onclick=()=>{mode=b.dataset.mm;go(0)});
 const behind=on=>document.querySelectorAll('.bar,main,body>.wrap').forEach(e=>e.inert=on);
-function open_(k){if(typeof k==='string')kind=k;clearPick();opener=document.activeElement;$('mech').hidden=false;$('mech').scrollTop=0;document.body.classList.add('quizzing');behind(true);route='maj';mode='draw';$('mpick').value=kind;go(0);$('mpick').focus({preventScroll:true})}
+function open_(k){setMech(typeof k==='string'?k:kind==='add'&&route==='eth'?'br':kind);clearPick();opener=document.activeElement;$('mech').hidden=false;$('mech').scrollTop=0;document.body.classList.add('quizzing');behind(true);mode='draw';$('mpick').value=picked();go(0);$('mpick').focus({preventScroll:true})}
 function close_(){$('mech').hidden=true;document.body.classList.remove('quizzing');behind(false);if(opener)opener.focus({preventScroll:true})}
 $('mopen').onclick=()=>open_();$('mx').onclick=close_;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('mech').hidden)close_()});
 // shortcuts on the propene and ethane cards
-const SHORT={propene:['add','▶ Mechanism with HBr'],ethane:['rad','▶ Mechanism with Cl₂']};
+const SHORT={propene:['add','▶ Mechanism with HBr'],ethane:['rad','▶ Mechanism with Cl₂'],ethene:['br','▶ Mechanism with Br₂']};
 document.querySelectorAll('.card').forEach(card=>{const m=SHORT[card.querySelector('h3').textContent];if(!m)return;
 const b=document.createElement('button');b.type='button';b.className='mbtn';b.textContent=m[1];b.onclick=e=>{e.stopPropagation();open_(m[0])};card.querySelector('figcaption').append(b)});
 })();
