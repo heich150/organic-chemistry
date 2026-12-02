@@ -122,7 +122,7 @@ body.hidenames .card:not(.shown) .mbtn,body.hidemols .card:not(.shown) .mbtn{dis
 #inkclear{position:fixed;left:14px;bottom:14px;z-index:61;padding:8px 14px;font-size:.95rem;box-shadow:0 2px 8px #0003}#inkclear[hidden]{display:none}
 @media print{#laser,#ink,#inkclear{display:none!important}}
 </style></head><body>
-<div class="wrap"><h1>Organic chemistry: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 2 Dec 2026, 08:22</small></p>
+<div class="wrap"><h1>Organic chemistry: Cambridge 9701 AS &amp; A Level</h1><p><small>Version: 2 Dec 2026, 08:33</small></p>
 <p>303 structures: compound classes with 1 to 10 carbon atoms, two syllabus examples above 10 carbons (shown at the slider’s “10+” setting) and some interesting molecules. The “Max C atoms” slider sets the limit for the compound classes (the default is 6). Apart from the alkanes up to C6 and the alkenes up to C4, expect a selection rather than every isomer.</p><p>Choose skeletal, all-atom (displayed formula) or 3D ball-and-stick view. Drag a 3D model to rotate it (on a touchscreen, drag sideways first), or use the arrow keys. To practise, hide the names or the molecules, then click or tap a card to check your answer, or start a random quiz. Type or click a molecular formula to find the molecules on this page that share it. Turn on “Shapes &amp; bonding”, then click or tap a carbon atom. The all-atom view shows every atom and bond, but many of its angles are not the real bond angles. For example, alkane chains are drawn with 90° angles, although the real angles are about 109.5°.</p></div>
 <div class="bar"><div class="wrap">
 <div class="tg" role="group" aria-labelledby="t-find"><span class="tgt" id="t-find">Find</span><div class="tgc"><span class="qwrap"><input id="q" type="search" placeholder="Name, class or formula, e.g. C4H8O2" aria-label="Search"><button id="qclear" type="button" aria-label="Clear search" title="Clear search" hidden>✕</button></span><select id="lv" aria-label="Level"><option value="">All levels</option><option value="as">AS only</option><option value="a">A Level (A2) additions</option></select><label class="maxc" for="mc">Max C atoms: <output id="mcv" for="mc">6</output><input id="mc" type="range" min="1" max="10" step="1" value="6" autocomplete="off"></label></div></div>
@@ -548,9 +548,9 @@ function frame(now){g.clearRect(0,0,innerWidth,innerHeight);pts=pts.filter(p=>no
 g.lineCap=g.lineJoin='round';
 for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],k=1-(now-b.t)/LIFE;if(b.gap)continue;
 g.strokeStyle=`rgba(255,40,40,${(0.85*k).toFixed(3)})`;g.lineWidth=1.5+4.5*k;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}
-if(head&&(head.down||now-head.t<LIFE)){const k=head.down?1:1-(now-head.t)/LIFE,gr=g.createRadialGradient(head.x,head.y,0,head.x,head.y,22);
+if(head&&(head.down||now-head.t<LIFE)){const k=head.down?1:1-(now-head.t)/LIFE,gr=g.createRadialGradient(head.x,head.y,0,head.x,head.y,9);
 gr.addColorStop(0,`rgba(255,60,60,${0.95*k})`);gr.addColorStop(.35,`rgba(255,30,30,${0.55*k})`);gr.addColorStop(1,'rgba(255,0,0,0)');
-g.fillStyle=gr;g.beginPath();g.arc(head.x,head.y,22,0,7);g.fill();g.fillStyle=`rgba(255,235,235,${k})`;g.beginPath();g.arc(head.x,head.y,3,0,7);g.fill()}
+g.fillStyle=gr;g.beginPath();g.arc(head.x,head.y,9,0,7);g.fill();g.fillStyle=`rgba(255,235,235,${k})`;g.beginPath();g.arc(head.x,head.y,2.4,0,7);g.fill()}
 raf=pts.length||(head&&(head.down||now-head.t<LIFE))?requestAnimationFrame(frame):0}
 const wake=()=>{if(!raf)raf=requestAnimationFrame(frame)};
 function ink(x,y,start){gi.lineCap=gi.lineJoin='round';gi.strokeStyle='#e11d1d';gi.lineWidth=3.2;gi.beginPath();
